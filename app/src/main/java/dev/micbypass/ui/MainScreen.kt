@@ -132,7 +132,7 @@ private enum class Readiness { OFF, ACTIVE, IN_CALL, NOT_ACTIVATED, NEED_MODULE,
 private val Readiness.working get() = this == Readiness.ACTIVE || this == Readiness.IN_CALL
 
 @Composable
-fun MainScreen(onOpenApps: () -> Unit, onOpenLog: () -> Unit, modifier: Modifier = Modifier) {
+fun MainScreen(onOpenApps: () -> Unit, onOpenLog: () -> Unit, onOpenAbout: () -> Unit, modifier: Modifier = Modifier) {
     val context = LocalContext.current
     val app = context.app
     val store = app.store
@@ -314,6 +314,7 @@ fun MainScreen(onOpenApps: () -> Unit, onOpenLog: () -> Unit, modifier: Modifier
                     onRefresh = { refresh++ },
                     onMessage = ::toast,
                     onOpenLog = onOpenLog,
+                    onOpenAbout = onOpenAbout,
                 )
             }
         }
@@ -689,6 +690,7 @@ private fun Advanced(
     onRefresh: () -> Unit,
     onMessage: (String?) -> Unit,
     onOpenLog: () -> Unit,
+    onOpenAbout: () -> Unit,
 ) {
     val context = LocalContext.current
     val store = context.app.store
@@ -736,6 +738,8 @@ private fun Advanced(
         }
         PanelDivider()
         NavRow(stringResource(R.string.action_logs), null, onOpenLog)
+        PanelDivider()
+        NavRow(stringResource(R.string.about_title), null, onOpenAbout)
     }
 }
 

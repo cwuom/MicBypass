@@ -40,7 +40,7 @@ import androidx.compose.ui.unit.dp
 import dev.micbypass.BuildConfig
 import dev.micbypass.R
 
-private enum class Page { MAIN, APPS, LOG }
+private enum class Page { MAIN, APPS, LOG, ABOUT }
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -77,11 +77,16 @@ class MainActivity : ComponentActivity() {
                             pages.SaveableStateProvider(target.name) {
                                 when (target) {
                                     Page.MAIN -> Column(m) {
-                                        TopBar(onOpenLog = { page = Page.LOG })
-                                        MainScreen(onOpenApps = { page = Page.APPS }, onOpenLog = { page = Page.LOG })
+                                        TopBar(onOpenLog = { page = Page.LOG }, onOpenAbout = { page = Page.ABOUT })
+                                        MainScreen(
+                                            onOpenApps = { page = Page.APPS },
+                                            onOpenLog = { page = Page.LOG },
+                                            onOpenAbout = { page = Page.ABOUT },
+                                        )
                                     }
                                     Page.APPS -> AppsScreen(onBack = { page = Page.MAIN }, modifier = m)
                                     Page.LOG -> LogScreen(onBack = { page = Page.MAIN }, modifier = m)
+                                    Page.ABOUT -> AboutScreen(onBack = { page = Page.MAIN }, modifier = m)
                                 }
                             }
                         }
@@ -93,7 +98,7 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-private fun TopBar(onOpenLog: () -> Unit) {
+private fun TopBar(onOpenLog: () -> Unit, onOpenAbout: () -> Unit) {
     val p = LocalPalette.current
     Row(
         Modifier.fillMaxWidth().padding(start = 22.dp, end = 8.dp, top = 6.dp, bottom = 2.dp),
@@ -108,6 +113,9 @@ private fun TopBar(onOpenLog: () -> Unit) {
         )
         IconButton(onClick = onOpenLog) {
             Icon(painterResource(R.drawable.ic_tab_list), contentDescription = stringResource(R.string.action_logs), tint = p.ink)
+        }
+        IconButton(onClick = onOpenAbout) {
+            Icon(painterResource(R.drawable.ic_info), contentDescription = stringResource(R.string.about_title), tint = p.ink)
         }
     }
 }

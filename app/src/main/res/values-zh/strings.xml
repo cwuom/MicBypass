@@ -205,4 +205,15 @@
         <item quantity="other">%d 个通道等待蓝牙就绪</item>
     </plurals>
     <string name="notif_restoring">正在恢复耳机通道…</string>
+
+    <string name="about_title">关于</string>
+    <string name="about_version">版本 %1$s（%2$d）</string>
+    <string name="about_tagline">通话时让蓝牙耳机保持 A2DP 音质。</string>
+    <string name="about_project">项目</string>
+    <string name="about_source">源代码</string>
+    <string name="about_issues">反馈问题</string>
+    <string name="about_license">开源协议</string>
+    <string name="about_notices">开源组件</string>
+    <string name="about_offline">MicBypass 不会联网，链接会在浏览器中打开。</string>
+    <string name="about_open_failed">没有可以打开此链接的应用</string>
 </resources>
