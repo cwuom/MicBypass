@@ -98,6 +98,10 @@ Release builds are signed with the debug key until you set up your own signing c
 
 The UI uses [Barlow Semi Condensed](https://github.com/jpt/barlow), licensed under the SIL Open Font License 1.1 ([licenses/Barlow-OFL.txt](licenses/Barlow-OFL.txt)).
 
+## License
+
+[MIT](LICENSE)
+
 ## Disclaimer
 
 MicBypass changes system audio and Bluetooth behaviour with root access. Use it at your own risk.

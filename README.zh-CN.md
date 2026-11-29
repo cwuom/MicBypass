@@ -98,6 +98,10 @@ KernelSU 3.x 需要装了元模块才会挂载模块文件。没有元模块时�
 
 界面字体 [Barlow Semi Condensed](https://github.com/jpt/barlow) 以 SIL Open Font License 1.1 授权（[licenses/Barlow-OFL.txt](licenses/Barlow-OFL.txt)）。
 
+## 开源协议
+
+[MIT](LICENSE)
+
 ## 免责声明
 
 MicBypass 通过 Root 修改系统的音频与蓝牙行为，使用风险自负。
