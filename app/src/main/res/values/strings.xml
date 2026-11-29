@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MicBypass</string>
+    <string name="xposed_description">Keeps selected apps from switching to the Bluetooth call channel or the speaker: during calls the headset stays on A2DP and the phone mic is used. Scope: System Framework.</string>
+
+    <!-- 通用操作 -->
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_logs">Logs &amp; diagnostics</string>
+    <string name="action_ok">Got it</string>
+    <string name="action_switch">Switch</string>
+    <string name="a11y_expanded">Expanded</string>
+    <string name="a11y_collapsed">Collapsed</string>
+    <string name="list_separator">", "</string>
+    <string name="failed_reason">Failed: %1$s</string>
+
+    <!-- 首页状态 -->
+    <string name="hero_off">Off</string>
+    <string name="hero_active">Active</string>
+    <string name="hero_in_call">In call</string>
+    <string name="hero_not_activated">Not activated</string>
+    <string name="hero_need_module">Not ready</string>
+    <string name="hero_no_apps">No apps</string>
+    <string name="detail_off">Turn on to keep calls on A2DP</string>
+    <string name="detail_active">%1$s · in effect</string>
+    <string name="detail_in_call">Headset on A2DP · phone mic</string>
+    <string name="detail_not_activated">Enable the module in LSPosed, then reboot</string>
+    <string name="detail_need_module">Regular mode needs the system module</string>
+    <string name="detail_no_apps">%1$s · pick apps to take over</string>
+    <string name="mode_xposed">Xposed</string>
+    <string name="mode_regular">Regular</string>
+    <string name="enable_title">Enable MicBypass</string>
+    <string name="enable_deferred">Turns off after this call</string>
+
+    <!-- 通路图 -->
+    <string name="route_headset">Headset</string>
+    <string name="route_phone">Phone</string>
+    <string name="route_audio">Audio · A2DP</string>
+    <string name="route_mic">Headset mic</string>
+    <string name="link_live">active</string>
+    <string name="link_idle">unused</string>
+    <string name="link_cut">cut</string>
+    <string name="route_a11y">Audio to headset: %1$s. Headset mic: %2$s. Phone mic: %3$s.</string>
+
+    <!-- 分组 -->
+    <string name="section_mode">Mode</string>
+    <string name="section_takeover">Takeover</string>
+    <string name="section_calls">During calls</string>
+    <string name="section_advanced">Advanced</string>
+
+    <string name="perm_needed">Bluetooth and notification access needed</string>
+    <string name="notice_crash">The system crashed or restarted soon after “%1$s” was turned on, so MicBypass turned it off.</string>
+    <string name="feature_voip_a2dp">Keep A2DP in VoIP calls</string>
+
+    <!-- 接管 -->
+    <string name="apps_title">Apps to take over</string>
+    <string name="apps_none">None selected</string>
+    <string name="apps_search">Search apps</string>
+    <string name="apps_no_inject">Nothing is injected into these apps</string>
+    <string name="apps_empty">No matching apps</string>
+    <plurals name="apps_selected">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+    <plurals name="lsposed_active">
+        <item quantity="one">Active · %d block</item>
+        <item quantity="other">Active · %d blocks</item>
+    </plurals>
+    <string name="lsposed_inactive">Not active</string>
+    <string name="lsposed_old">An older module is still loaded. Reboot to update it.</string>
+    <string name="lsposed_setup">Enable the module in LSPosed (scope: System Framework), then reboot.</string>
+    <string name="lsposed_open">Open LSPosed</string>
+    <string name="lsposed_need_root">Root is required. You can also open LSPosed from its notification.</string>
+    <string name="lsposed_failed">Couldn\'t open LSPosed (%1$s). Open it from its notification.</string>
+    <string name="lsposed_secret_code">dialer code</string>
+    <string name="event_route">Blocked %1$s from switching to %2$s (%3$s)</string>
+    <string name="event_call">%1$s call kept on A2DP</string>
+    <string name="regular_title">Headset call channel</string>
+    <string name="regular_need_module">Needs module</string>
+    <string name="regular_blocked">Disconnected</string>
+    <string name="regular_normal">Normal</string>
+    <string name="regular_hint">Disconnected while a selected app is in use, restored when you leave it.</string>
+    <string name="regular_setup">Set up</string>
+
+    <!-- 通话时 -->
+    <string name="call_volume_title">Call volume</string>
+    <string name="call_volume_original">Original</string>
+    <string name="call_volume_hint">Relative to the original. Changes apply within about 2 s during a call.</string>
+    <string name="call_volume_hint_boost">Above 100% is digital gain.</string>
+    <string name="call_volume_hint_loud">Heavy gain compresses the sound. Mind your hearing.</string>
+    <string name="duck_title">Media volume in calls</string>
+    <string name="duck_off">No ducking</string>
+    <string name="duck_hint">Lowers music and game audio during calls, restored after hang-up.</string>
+
+    <!-- 高级 -->
+    <string name="routing_input">Recording input</string>
+    <string name="routing_output">Media output</string>
+    <string name="target_system">System default</string>
+    <string name="target_builtin_mic">Phone mic</string>
+    <string name="target_wired">Wired headset</string>
+    <string name="target_usb">USB</string>
+    <string name="target_bluetooth">Bluetooth headset</string>
+    <string name="target_speaker">Speaker</string>
+    <string name="target_earpiece">Earpiece</string>
+    <string name="module_title">System module</string>
+    <string name="module_active">Active</string>
+    <string name="module_checking">Checking…</string>
+    <string name="module_no_root">No root</string>
+    <string name="module_state_not_installed">Not installed</string>
+    <string name="module_state_pending_reboot">Reboot pending</string>
+    <string name="module_state_remove_pending">Removed after reboot</string>
+    <string name="module_state_disabled">Disabled</string>
+    <string name="module_state_not_mounted">Not loaded</string>
+    <string name="module_state_outdated">Needs update</string>
+    <string name="module_need_meta">KernelSU needs a metamodule first, such as meta-overlayfs.</string>
+    <string name="module_reboot_hint">Takes effect after a reboot.</string>
+    <string name="module_hint">Needed for Regular mode and preferred devices.</string>
+    <string name="module_install">Install</string>
+    <string name="module_update">Update</string>
+    <string name="module_reboot">Reboot</string>
+    <string name="module_open_kernelsu">Open KernelSU</string>
+    <string name="module_remove">Remove</string>
+    <string name="module_installed">Installed. Reboot to apply.</string>
+    <string name="module_removed">Marked for removal. Takes effect after a reboot.</string>
+    <string name="module_no_manager">No Magisk, KernelSU or APatch found</string>
+    <string name="module_split_apk">This copy was installed as split APKs. Install the full APK and try again.</string>
+    <string name="kernelsu_not_found">KernelSU manager not found</string>
+    <string name="status_service">Background service</string>
+    <string name="status_running">Running</string>
+    <string name="status_stopped">Not running</string>
+    <string name="status_audio_mode">Audio mode</string>
+    <string name="status_call_output">Call output</string>
+    <string-array name="audio_modes">
+        <item>Normal</item>
+        <item>Ringtone</item>
+        <item>Phone call</item>
+        <item>VoIP call</item>
+        <item>Call screening</item>
+        <item>Call redirect</item>
+        <item>VoIP redirect</item>
+    </string-array>
+    <string name="language">Language</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_zh" translatable="false">简体中文</string>
+    <string name="lang_en" translatable="false">English</string>
+
+    <!-- 对话框 -->
+    <string name="switch_blocked_title">Can\'t switch during a call</string>
+    <string name="switch_blocked_text">End the call first, then switch.</string>
+    <string name="regular_confirm_title">Switch to Regular mode?</string>
+    <string name="regular_confirm_text">Regular mode disconnects the headset call channel instead of using LSPosed. It may not work for apps that switch to the speaker on their own, such as QQ, and it needs the system module.</string>
+
+    <!-- 设备 -->
+    <string name="device_earpiece">Earpiece</string>
+    <string name="device_speaker">Speaker</string>
+    <string name="device_wired_headset">Wired headset</string>
+    <string name="device_wired_headphones">Wired headphones</string>
+    <string name="device_sco">Bluetooth SCO</string>
+    <string name="device_a2dp">Bluetooth A2DP</string>
+    <string name="device_usb">USB device</string>
+    <string name="device_builtin_mic">Built-in mic</string>
+    <string name="device_usb_headset">USB headset</string>
+    <string name="device_ble_headset">LE Audio headset</string>
+    <string name="device_ble_speaker">LE Audio speaker</string>
+
+    <!-- 日志页 -->
+    <string name="log_generate">Generate report</string>
+    <string name="log_generating">Generating…</string>
+    <string name="log_copy">Copy</string>
+    <string name="log_share">Share</string>
+    <string name="log_save">Save to Downloads</string>
+    <string name="log_hint">Long-press text to select it.</string>
+    <string name="log_report">Diagnostic report</string>
+    <string name="log_collapse">Hide</string>
+    <string name="log_events">Events</string>
+    <string name="log_empty">No events yet</string>
+    <string name="log_copied">Copied</string>
+    <string name="log_saved">Saved to Downloads/%1$s</string>
+    <string name="log_save_failed">Couldn\'t save the file</string>
+    <string name="log_share_subject">MicBypass diagnostics</string>
+
+    <!-- 事件日志 -->
+    <string name="log_sync_failed">✗ Couldn\'t apply settings: %1$s</string>
+    <string name="log_service_start_failed">✗ Couldn\'t start the background service: %1$s</string>
+    <string name="log_service_started">Service started</string>
+    <string name="log_service_stopped">Service stopped</string>
+    <string name="log_reconcile_failed">✗ Scheduler error: %1$s</string>
+    <plurals name="log_privilege_pending">
+        <item quantity="one">· Privileges not granted yet, %d change waiting</item>
+        <item quantity="other">· Privileges not granted yet, %d changes waiting</item>
+    </plurals>
+    <string name="log_restored">✓ Restored %1$s @ %2$s</string>
+    <string name="log_unpaired">· Device unpaired, skipped restoring %1$s</string>
+    <string name="log_blocked">✓ Blocked %1$s @ %2$s (previous policy %3$d)</string>
+    <string name="log_voip_hold">✓ VoIP call: audio policy kept at NORMAL, sound stays on A2DP</string>
+    <string name="log_voip_release">✓ VoIP call: call state handed back to the system</string>
+    <string name="log_set_phone_state_failed">✗ setPhoneState failed: %1$s</string>
+    <string name="log_route_set">→ Route[%1$s] = %2$s</string>
+    <string name="log_route_reset">→ Route[%1$s] back to system default</string>
+    <string name="log_route_failed">✗ Route[%1$s] failed: %2$s</string>
+    <string name="log_bt_call_failed">✗ %1$s failed: %2$s</string>
+    <string name="log_lsposed_opened">Opened LSPosed manager: %1$s</string>
+    <string name="log_lsposed_failed">✗ Couldn\'t open LSPosed manager: %1$s</string>
+
+    <!-- 诊断报告 -->
+    <string name="diag_device">Device</string>
+    <string name="diag_privileged">Privileged permissions</string>
+    <string name="diag_config">Config</string>
+    <string name="diag_runtime">Runtime status</string>
+    <string name="diag_hook_inactive">Not active (no response)</string>
+    <string name="diag_hook_events">Blocks</string>
+    <string name="diag_hook_trace">Call trace</string>
+    <string name="diag_events">Events</string>
+
+    <!-- 通知 -->
+    <string name="notif_channel">Status</string>
+    <string name="notif_idle">Standing by, no headset mic blocked</string>
+    <plurals name="notif_blocking">
+        <item quantity="one">Blocking %d headset mic channel, A2DP kept</item>
+        <item quantity="other">Blocking %d headset mic channels, A2DP kept</item>
+    </plurals>
+    <plurals name="notif_pending">
+        <item quantity="one">%d channel waiting for Bluetooth</item>
+        <item quantity="other">%d channels waiting for Bluetooth</item>
+    </plurals>
+    <string name="notif_restoring">Restoring headset channels…</string>
+</resources>

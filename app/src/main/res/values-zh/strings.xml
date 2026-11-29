@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="xposed_description">为选中的应用拦截蓝牙通话通道与扬声器切换，通话时耳机保持 A2DP，麦克风使用手机。作用域：系统框架。</string>
+
+    <string name="action_back">返回</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_clear">清空</string>
+    <string name="action_grant">授予</string>
+    <string name="action_logs">日志与诊断</string>
+    <string name="action_ok">知道了</string>
+    <string name="action_switch">切换</string>
+    <string name="a11y_expanded">已展开</string>
+    <string name="a11y_collapsed">已收起</string>
+    <string name="list_separator">、</string>
+    <string name="failed_reason">失败：%1$s</string>
+
+    <string name="hero_off">已关闭</string>
+    <string name="hero_active">已开启</string>
+    <string name="hero_in_call">通话中</string>
+    <string name="hero_not_activated">未激活</string>
+    <string name="hero_need_module">未就绪</string>
+    <string name="hero_no_apps">未选应用</string>
+    <string name="detail_off">开启后通话保持 A2DP 音质</string>
+    <string name="detail_active">%1$s · 已生效</string>
+    <string name="detail_in_call">耳机 A2DP + 手机麦克风</string>
+    <string name="detail_not_activated">在 LSPosed 启用模块并重启</string>
+    <string name="detail_need_module">常规模式需要系统化模块</string>
+    <string name="detail_no_apps">%1$s · 选择要接管的应用</string>
+    <string name="mode_xposed">Xposed</string>
+    <string name="mode_regular">常规</string>
+    <string name="enable_title">启用 MicBypass</string>
+    <string name="enable_deferred">当前通话结束后关闭</string>
+
+    <string name="route_headset">耳机</string>
+    <string name="route_phone">手机</string>
+    <string name="route_audio">声音 · A2DP</string>
+    <string name="route_mic">耳机麦克风</string>
+    <string name="link_live">接通</string>
+    <string name="link_idle">未使用</string>
+    <string name="link_cut">已切断</string>
+    <string name="route_a11y">耳机声音：%1$s；耳机麦克风：%2$s；手机麦克风：%3$s。</string>
+
+    <string name="section_mode">模式</string>
+    <string name="section_takeover">接管</string>
+    <string name="section_calls">通话时</string>
+    <string name="section_advanced">高级</string>
+
+    <string name="perm_needed">需要蓝牙与通知权限</string>
+    <string name="notice_crash">上次启用「%1$s」后不久系统发生了崩溃或重启，已自动关闭该功能。</string>
+    <string name="feature_voip_a2dp">网络通话保持 A2DP</string>
+
+    <string name="apps_title">接管的应用</string>
+    <string name="apps_none">未选择</string>
+    <string name="apps_search">搜索应用</string>
+    <string name="apps_no_inject">不会注入这些应用</string>
+    <string name="apps_empty">没有匹配的应用</string>
+    <plurals name="apps_selected">
+        <item quantity="other">已选 %d 个</item>
+    </plurals>
+    <plurals name="lsposed_active">
+        <item quantity="other">已激活 · 拦截 %d 次</item>
+    </plurals>
+    <string name="lsposed_inactive">未激活</string>
+    <string name="lsposed_old">系统中仍是旧版模块，重启手机后生效</string>
+    <string name="lsposed_setup">在 LSPosed 启用模块（作用域：系统框架）后重启</string>
+    <string name="lsposed_open">打开 LSPosed</string>
+    <string name="lsposed_need_root">需要 Root，或从通知栏打开 LSPosed</string>
+    <string name="lsposed_failed">没能打开 LSPosed（%1$s），请从通知栏打开</string>
+    <string name="lsposed_secret_code">拨号暗码</string>
+    <string name="event_route">拦截 %1$s 切换到%2$s（%3$s）</string>
+    <string name="event_call">%1$s 进入通话，声音留在 A2DP</string>
+    <string name="regular_title">耳机通话通道</string>
+    <string name="regular_need_module">需要模块</string>
+    <string name="regular_blocked">已断开</string>
+    <string name="regular_normal">正常</string>
+    <string name="regular_hint">选中的应用使用时断开，离开后恢复</string>
+    <string name="regular_setup">去安装</string>
+
+    <string name="call_volume_title">通话音量</string>
+    <string name="call_volume_original">原声</string>
+    <string name="call_volume_hint">相对原声，通话中拖动约 2 秒内生效</string>
+    <string name="call_volume_hint_boost">超过 100% 为数字增益</string>
+    <string name="call_volume_hint_loud">增益很大，声音会被压缩，注意保护听力</string>
+    <string name="duck_title">通话时媒体音量</string>
+    <string name="duck_off">不压低</string>
+    <string name="duck_hint">通话中压低音乐与游戏声音，挂断后恢复</string>
+
+    <string name="routing_input">录音输入</string>
+    <string name="routing_output">媒体输出</string>
+    <string name="target_system">跟随系统</string>
+    <string name="target_builtin_mic">手机麦克风</string>
+    <string name="target_wired">有线耳机</string>
+    <string name="target_usb">USB</string>
+    <string name="target_bluetooth">蓝牙耳机</string>
+    <string name="target_speaker">扬声器</string>
+    <string name="target_earpiece">听筒</string>
+    <string name="module_title">系统化模块</string>
+    <string name="module_active">已生效</string>
+    <string name="module_checking">检测中…</string>
+    <string name="module_no_root">无 Root</string>
+    <string name="module_state_not_installed">未安装</string>
+    <string name="module_state_pending_reboot">等待重启</string>
+    <string name="module_state_remove_pending">重启后移除</string>
+    <string name="module_state_disabled">已禁用</string>
+    <string name="module_state_not_mounted">未加载</string>
+    <string name="module_state_outdated">需更新</string>
+    <string name="module_need_meta">KernelSU 需要先安装元模块（如 meta-overlayfs）</string>
+    <string name="module_reboot_hint">重启后生效</string>
+    <string name="module_hint">常规模式与首选设备需要它</string>
+    <string name="module_install">安装</string>
+    <string name="module_update">更新</string>
+    <string name="module_reboot">重启</string>
+    <string name="module_open_kernelsu">打开 KernelSU</string>
+    <string name="module_remove">移除</string>
+    <string name="module_installed">已安装，重启后生效</string>
+    <string name="module_removed">已标记移除，重启后生效</string>
+    <string name="module_no_manager">未识别到 Magisk / KernelSU / APatch</string>
+    <string name="module_split_apk">当前是 split APK 安装，无法系统化，请用完整 APK 安装后再试</string>
+    <string name="kernelsu_not_found">没找到 KernelSU 管理器</string>
+    <string name="status_service">后台服务</string>
+    <string name="status_running">运行中</string>
+    <string name="status_stopped">未运行</string>
+    <string name="status_audio_mode">音频模式</string>
+    <string name="status_call_output">通话输出</string>
+    <string-array name="audio_modes">
+        <item>普通</item>
+        <item>来电响铃</item>
+        <item>电话通话</item>
+        <item>VoIP 通话</item>
+        <item>来电筛选</item>
+        <item>通话转接</item>
+        <item>VoIP 转接</item>
+    </string-array>
+    <string name="language">语言</string>
+    <string name="lang_system">跟随系统</string>
+
+    <string name="switch_blocked_title">通话中不能切换模式</string>
+    <string name="switch_blocked_text">请先结束通话再切换。</string>
+    <string name="regular_confirm_title">切换到常规模式？</string>
+    <string name="regular_confirm_text">常规模式靠断开耳机通话通道实现，不需要 LSPosed，但对 QQ 等会自己切到扬声器的应用可能无效，且需要系统化模块。</string>
+
+    <string name="device_earpiece">听筒</string>
+    <string name="device_speaker">扬声器</string>
+    <string name="device_wired_headset">有线耳麦</string>
+    <string name="device_wired_headphones">有线耳机</string>
+    <string name="device_sco">蓝牙 SCO</string>
+    <string name="device_a2dp">蓝牙 A2DP</string>
+    <string name="device_usb">USB 设备</string>
+    <string name="device_builtin_mic">内置麦克风</string>
+    <string name="device_usb_headset">USB 耳机</string>
+    <string name="device_ble_headset">LE Audio 耳机</string>
+    <string name="device_ble_speaker">LE Audio 音箱</string>
+
+    <string name="log_generate">生成诊断报告</string>
+    <string name="log_generating">生成中…</string>
+    <string name="log_copy">复制</string>
+    <string name="log_share">分享</string>
+    <string name="log_save">保存到下载</string>
+    <string name="log_hint">长按文字可选择复制</string>
+    <string name="log_report">诊断报告</string>
+    <string name="log_collapse">收起</string>
+    <string name="log_events">事件</string>
+    <string name="log_empty">暂无事件</string>
+    <string name="log_copied">已复制</string>
+    <string name="log_saved">已保存到 下载/%1$s</string>
+    <string name="log_save_failed">保存失败</string>
+    <string name="log_share_subject">MicBypass 诊断</string>
+
+    <string name="log_sync_failed">✗ 下发配置失败：%1$s</string>
+    <string name="log_service_start_failed">✗ 无法启动后台服务：%1$s</string>
+    <string name="log_service_started">服务启动</string>
+    <string name="log_service_stopped">服务停止</string>
+    <string name="log_reconcile_failed">✗ 调度异常：%1$s</string>
+    <plurals name="log_privilege_pending">
+        <item quantity="other">· 特权未生效，暂不切换（%d 项待执行）</item>
+    </plurals>
+    <string name="log_restored">✓ 恢复 %1$s @ %2$s</string>
+    <string name="log_unpaired">· 设备已取消配对，放弃恢复 %1$s</string>
+    <string name="log_blocked">✓ 屏蔽 %1$s @ %2$s（原策略 %3$d）</string>
+    <string name="log_voip_hold">✓ 网络通话：音频策略置回 NORMAL，声音保持 A2DP</string>
+    <string name="log_voip_release">✓ 网络通话：已交还系统通话状态</string>
+    <string name="log_set_phone_state_failed">✗ setPhoneState 失败：%1$s</string>
+    <string name="log_route_set">→ 路由[%1$s] = %2$s</string>
+    <string name="log_route_reset">→ 路由[%1$s] 恢复系统默认</string>
+    <string name="log_route_failed">✗ 路由[%1$s] 失败：%2$s</string>
+    <string name="log_bt_call_failed">✗ %1$s 失败：%2$s</string>
+    <string name="log_lsposed_opened">打开 LSPosed 管理器：%1$s</string>
+    <string name="log_lsposed_failed">✗ 打开 LSPosed 管理器失败：%1$s</string>
+
+    <string name="diag_device">设备</string>
+    <string name="diag_privileged">特权权限</string>
+    <string name="diag_config">配置</string>
+    <string name="diag_runtime">运行状态</string>
+    <string name="diag_hook_inactive">未激活（没有回应）</string>
+    <string name="diag_hook_events">拦截记录</string>
+    <string name="diag_hook_trace">调用追踪</string>
+    <string name="diag_events">事件</string>
+
+    <string name="notif_channel">运行状态</string>
+    <string name="notif_idle">待命中，未屏蔽任何耳机麦克风</string>
+    <plurals name="notif_blocking">
+        <item quantity="other">已屏蔽 %d 个耳机麦克风通道，A2DP 保持</item>
+    </plurals>
+    <plurals name="notif_pending">
+        <item quantity="other">%d 个通道等待蓝牙就绪</item>
+    </plurals>
+    <string name="notif_restoring">正在恢复耳机通道…</string>
+</resources>
